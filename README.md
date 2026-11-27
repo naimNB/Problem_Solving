@@ -6,8 +6,8 @@
 [![CodeChef](https://img.shields.io/badge/CodeChef-Contests-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/)
 [![AtCoder](https://img.shields.io/badge/AtCoder-ABC-222222?style=for-the-badge)](https://atcoder.jp/)
 [![VJudge](https://img.shields.io/badge/VJudge-Contests-blue?style=for-the-badge)](https://vjudge.net/)
-[![GitHub repo size](https://img.shields.io/github/repo-size/naimNB/Problem_Solving?style=for-the-badge)](https://github.com/naimNB/Problem_Solving)
-[![Last Commit](https://img.shields.io/github/last-commit/naimNB/Problem_Solving?style=for-the-badge)](https://github.com/naimNB/Problem_Solving/commits/main)
+[![GitHub repo size](https://img.shields.io/github/repo-size/bynaim/Problem_Solving?style=for-the-badge)](https://github.com/bynaim/Problem_Solving)
+[![Last Commit](https://img.shields.io/github/last-commit/bynaim/Problem_Solving?style=for-the-badge)](https://github.com/bynaim/Problem_Solving/commits/main)
 
 A systematically organized repository tracking my journey in **Competitive Programming**, **Data Structures**, and **Algorithm Design**. This repository documents clean, tested, and optimized solutions to problems from leading online judges including **Codeforces**, **CodeChef**, **AtCoder**, **VJudge**, and **CSES**, alongside structured weekly tracks (XPSC) and data structure practice.
 
@@ -261,9 +261,9 @@ Local testing configs and problem test-cases are managed using the **Competitive
 ## 👤 Author & Connect
 
 - **Author**: Md Naim
-- **GitHub**: [@naimNB](https://github.com/naimNB)
+- **GitHub**: [@bynaim](https://github.com/bynaim)
 - **Email**: [naim.cse2004@gmail.com](mailto:naim.cse2004@gmail.com)
-- **Repository**: [naimNB/Problem_Solving](https://github.com/naimNB/Problem_Solving)
+- **Repository**: [bynaim/Problem_Solving](https://github.com/bynaim/Problem_Solving)
 
 ---
 
